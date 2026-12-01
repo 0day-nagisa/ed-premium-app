@@ -4,7 +4,6 @@ import { C } from './theme';
 import { T, Linkify } from './ui';
 import { emitEgg } from './eggBus';
 
-// Modifie ces deux lignes pour changer le nom affiché dans les crédits
 const CREATOR = 'Nagisa';
 const VERSION = 'v9';
 
